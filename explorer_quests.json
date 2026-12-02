@@ -6,20 +6,37 @@
         "name": "The Ancient Wonder",
         "title": "Quest: Stonehenge",
         "image": "android.resource://com.fdb.virtualworldguesser/drawable/explorer",
-        "poem": "Begin where the tidal river meets the sea,\nWhere bridges span and history flows free.\nIn the capital where towers stand tall,\nWhere royal crowns mark passing times for all.\n\nJourney west where the chalk hills rise,\nThrough counties where ancient wisdom lies.\nSeek the plain where armies once trained,\nWhere prehistoric mysteries remained.\n\nFrom the city of Roman baths, travel south and east,\nWhere Neolithic builders never ceased.\nFind where standing sentinels align,\nWith solstice sun and stars divine.\nEight miles north of the cathedral spire,\nWhere druids' dreams set hearts afire.",
+        "poem": "Begin where the tidal river meets the sea,\nWhere bridges span and history flows free.\nIn the capital where towers stand tall,\nWhere royal crowns mark passing times for all.\n\nJourney west where the chalk hills rise,\nThrough counties where ancient wisdom lies.\nSeek the city where hot springs still flow,\nWhere Romans came to bathe long ago.\n\nFrom the city of Roman baths, travel south and east,\nTo the plain where Neolithic builders never ceased.\nFind where standing sentinels align,\nWith solstice sun and stars divine.\nEight miles north of the cathedral spire,\nWhere druids' dreams set hearts afire.",
         "location": {
           "name": "Stonehenge",
           "latitude": 51.1789,
           "longitude": -1.8262,
           "type": "HISTORICAL_SITE"
         },
+        "solveRadiusKm": 5.0,
+        "waypoints": [
+          {
+            "name": "London",
+            "latitude": 51.5074,
+            "longitude": -0.1278,
+            "radiusKm": 25,
+            "funFact": "The Thames is tidal as far upstream as Teddington, and at London Bridge it can rise and fall by about seven metres."
+          },
+          {
+            "name": "Bath",
+            "latitude": 51.3811,
+            "longitude": -2.359,
+            "radiusKm": 8,
+            "funFact": "Bath's hot springs deliver more than a million litres of water a day at about 46°C."
+          }
+        ],
         "packageName": "starter_pack",
         "pointsReward": 5000,
         "rewardBadge": "quest_icon",
         "hints": [
-          "This region has a long tradition of creating ceremonial spaces in open landscapes",
-          "Ancient peoples here built structures that connected them to the natural world around them",
-          "The area is known for prehistoric monuments that mark significant places in the landscape"
+          "The journey begins in the capital of England, on the River Thames.",
+          "The second stop is a spa city in Somerset, about 100 miles west of London.",
+          "The stone circle stands on Salisbury Plain beside the A303 road, about two miles west of Amesbury."
         ],
         "difficulty": "medium",
         "funFact": "Some of Stonehenge's smaller bluestones were hauled about 150 miles from the Preseli Hills in Wales."
@@ -29,20 +46,37 @@
         "name": "The Lost Citadel",
         "title": "Quest: Machu Picchu",
         "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=300&fit=crop",
-        "poem": "Start where the empire's heart once beat,\nAt eleven thousand feet where cultures meet.\nIn the city where conquistadors found gold,\nWhere Incan walls their stories told.\n\nFollow the blessed valley's winding way,\nWhere terraced fields still greet the day.\nJourney northwest along the river's course,\nWhere condors soar with natural force.\n\nClimb beyond the town where waters warm,\nWhere mountain paths show no relenting.\nSeek the ridge between two peaks that guard,\nThe citadel where history's scarred.\nAt eight thousand feet, the lost city waits,\nWhere twin summits create the gates.",
+        "poem": "Start where the empire's heart once beat,\nAt eleven thousand feet where cultures meet.\nIn the city where conquistadors found gold,\nWhere Incan walls their stories told.\n\nFollow the sacred valley's winding way,\nWhere terraced fields still greet the day.\nJourney northwest along the river's course,\nTo the town where waters warm at their source.\n\nClimb above the town where the railway ends,\nWhere the mountain path steeply bends.\nSeek the ridge between two peaks that guard,\nThe citadel where history's scarred.\nAt eight thousand feet, the lost city waits,\nWhere twin summits create the gates.",
         "location": {
           "name": "Machu Picchu",
           "latitude": -13.1631,
-          "longitude": -72.5450,
+          "longitude": -72.545,
           "type": "HISTORICAL_SITE"
         },
+        "solveRadiusKm": 1.5,
+        "waypoints": [
+          {
+            "name": "Cusco",
+            "latitude": -13.532,
+            "longitude": -71.9675,
+            "radiusKm": 15,
+            "funFact": "Cusco sits at about 3,400 metres, and many of its colonial buildings stand on Inca stone foundations."
+          },
+          {
+            "name": "Aguas Calientes",
+            "latitude": -13.1547,
+            "longitude": -72.5254,
+            "radiusKm": 3,
+            "funFact": "Aguas Calientes has no road link to the rest of Peru, so visitors arrive by train or on foot."
+          }
+        ],
         "packageName": "starter_pack",
         "pointsReward": 5000,
         "rewardBadge": "quest_icon",
         "hints": [
-          "This civilization mastered agriculture on steep mountain slopes using terraced farming techniques",
-          "The culture excelled at building in high-altitude environments with sophisticated stone masonry",
-          "Ancient peoples here created settlements that harmonized with dramatic natural landscapes"
+          "The journey begins in the old Inca capital, high in the Andes of southern Peru.",
+          "The second stop is the small town at the end of the railway in the Urubamba valley, named for its hot springs.",
+          "The ruins sit on the ridge directly above Aguas Calientes, inside a tight loop of the Urubamba River."
         ],
         "difficulty": "medium",
         "funFact": "Machu Picchu was built around 1450 as a royal estate for the Inca emperor Pachacuti, and the Spanish conquistadors never found it."
@@ -52,20 +86,37 @@
         "name": "The Mighty Monument",
         "title": "Quest: Taj Mahal",
         "image": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=400&h=300&fit=crop",
-        "poem": "Begin where seven cities once stood,\nThe capital where empires understood.\nWhere the fortress of scarlet guards the old,\nAnd Mughal stories are still told.\n\nTravel southeast on the sacred river's path,\nWhere Ganges' sister flows its math.\nJourney to the city of the red stone,\nWhere marble dreams are widely known.\n\nFrom the stronghold of crimson hue,\nLook across where gardens grew.\nFollow the river's eastern shore,\nWhere symmetry and beauty soar.\nFind the mausoleum of purest white,\nReflected in the water's light.",
+        "poem": "Begin where seven cities once stood,\nThe capital where empires understood.\nWhere the fortress of scarlet guards the old,\nAnd Mughal stories are still told.\n\nTravel southeast on the sacred river's path,\nWhere the Ganges' sister winds toward its bath.\nJourney to the city of the Mughal throne,\nAnd find its stronghold of red sandstone.\n\nFrom the stronghold of crimson hue,\nLook across where gardens grew.\nFollow the river's eastern bend,\nWhere symmetry and beauty blend.\nFind the mausoleum of purest white,\nReflected in the water's light.",
         "location": {
           "name": "Taj Mahal",
           "latitude": 27.1751,
           "longitude": 78.0421,
           "type": "LANDMARK"
         },
+        "solveRadiusKm": 1.0,
+        "waypoints": [
+          {
+            "name": "Delhi",
+            "latitude": 28.6562,
+            "longitude": 77.241,
+            "radiusKm": 20,
+            "funFact": "Delhi's Red Fort was completed in 1648, and India's prime minister raises the national flag there every Independence Day."
+          },
+          {
+            "name": "Agra",
+            "latitude": 27.1795,
+            "longitude": 78.0211,
+            "radiusKm": 4,
+            "funFact": "Shah Jahan spent his last years confined in Agra Fort, with a view down the river to the tomb he had built."
+          }
+        ],
         "packageName": "starter_pack",
         "pointsReward": 5000,
         "rewardBadge": "quest_icon",
         "hints": [
-          "This region has a rich tradition of creating monuments that blend architectural beauty with deep emotional meaning",
-          "The culture is known for exquisite marble craftsmanship and symmetrical design principles",
-          "Historical love stories have inspired some of the world's most celebrated architectural achievements here"
+          "The journey begins in India's capital, at the red sandstone fort of the Mughal emperors.",
+          "The second stop is the great red fort in the city of Agra, about 200 km south-east of Delhi.",
+          "The tomb stands on the south bank of the Yamuna River, about 2.5 km east of Agra Fort."
         ],
         "difficulty": "medium",
         "funFact": "The Taj Mahal was built by Shah Jahan as a tomb for his wife Mumtaz Mahal, and took about two decades to complete."
@@ -75,20 +126,37 @@
         "name": "The Eternal Feat",
         "title": "Quest: Great Pyramid of Giza",
         "image": "android.resource://com.fdb.virtualworldguesser/drawable/knight_explorer",
-        "poem": "Start where the river splits in two,\nIn the city where minarets pierce the blue.\nWhere the fortress stands on high,\nAnd ancient markets never die.\n\nCross the life-giving river's western side,\nWhere pharaohs' tombs in grandeur hide.\nJourney to the plateau of three,\nWhere pyramids reach eternally.\n\nFrom the watcher with human visage,\nNavigate through time and space.\nSeek the largest, oldest of the three,\nBuilt for the pharaoh of eternity.\nOn the plateau's highest ground,\nWhere ancient mysteries are found.",
+        "poem": "Start where the river splits in two,\nIn the city where minarets pierce the blue.\nWhere the fortress stands on high,\nAnd ancient markets never die.\n\nCross the life-giving river to its western side,\nWhere pharaohs' tombs in grandeur hide.\nClimb to the plateau at the desert's rim,\nAnd find the lion with a human face, ancient and grim.\n\nFrom the watcher with human visage,\nTurn to the peaks of a vanished age.\nSeek the largest, oldest of the three,\nBuilt for the pharaoh of eternity.\nOn the plateau's northern ground,\nWhere ancient mysteries are found.",
         "location": {
           "name": "Great Pyramid of Giza",
           "latitude": 29.9792,
           "longitude": 31.1342,
           "type": "HISTORICAL_SITE"
         },
+        "solveRadiusKm": 0.5,
+        "waypoints": [
+          {
+            "name": "Cairo",
+            "latitude": 30.0299,
+            "longitude": 31.2611,
+            "radiusKm": 8,
+            "funFact": "Cairo's Citadel was begun by Saladin in the 1170s and was the seat of Egypt's rulers for almost 700 years."
+          },
+          {
+            "name": "Great Sphinx",
+            "latitude": 29.9753,
+            "longitude": 31.1376,
+            "radiusKm": 1.5,
+            "funFact": "The Great Sphinx was carved from a single outcrop of limestone and is about 73 metres long."
+          }
+        ],
         "packageName": "starter_pack",
         "pointsReward": 5000,
         "rewardBadge": "quest_icon",
         "hints": [
-          "This ancient civilization developed advanced techniques for constructing monumental structures",
-          "The culture perfected methods of preserving and honoring their rulers through grand architectural projects",
-          "This region is renowned for creating some of humanity's earliest and most enduring architectural marvels"
+          "The journey begins in Egypt's capital, at the hilltop citadel above the old city.",
+          "The second stop is the great statue on the Giza plateau, at the western edge of greater Cairo.",
+          "It is the northernmost of the three large pyramids, about 500 metres north-west of the Sphinx."
         ],
         "difficulty": "medium",
         "funFact": "The Great Pyramid of Giza was the tallest human-made structure in the world for nearly four thousand years."
@@ -98,20 +166,37 @@
         "name": "The Modern Marvel",
         "title": "Quest: Eiffel Tower",
         "image": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=400&h=300&fit=crop",
-        "poem": "Begin at the cathedral with gargoyles and rose,\nOn the island where the city arose.\nWhere Gothic spires touch the sky,\nAnd legends of the bell-ringer never die.\n\nCross the river to the Left Bank's side,\nWhere culture and history coincide.\nJourney west along the water's flow,\nPast the palace where treasures glow.\n\nContinue to the Field of Mars,\nWhere military parades left their scars.\nSeek the iron lattice that pierces the sky,\nWhere an engineer's vision lies high.\nAt the park's northwestern edge you'll find,\nThe tower that captures every mind.",
+        "poem": "Begin at the cathedral with gargoyles and rose,\nOn the island where the city arose.\nWhere Gothic spires touch the sky,\nAnd legends of the bell-ringer never die.\n\nFollow the river as it flows to the west,\nAlong the Right Bank where kings took their rest.\nSeek the palace where treasures glow,\nWhere a glass pyramid lights the courtyard below.\n\nCross the river to the Left Bank's side,\nAnd follow the water's westward glide.\nContinue to the Field of Mars,\nWhere military parades left their scars.\nSeek the iron lattice that pierces the sky,\nAt the park's northwestern edge, standing high.",
         "location": {
           "name": "Eiffel Tower",
           "latitude": 48.8584,
           "longitude": 2.2945,
           "type": "LANDMARK"
         },
+        "solveRadiusKm": 1.2,
+        "waypoints": [
+          {
+            "name": "Notre-Dame",
+            "latitude": 48.853,
+            "longitude": 2.3499,
+            "radiusKm": 6,
+            "funFact": "Notre-Dame stands on the Île de la Cité, and road distances from Paris are measured from a marker in the square in front of it."
+          },
+          {
+            "name": "Louvre",
+            "latitude": 48.8606,
+            "longitude": 2.3376,
+            "radiusKm": 1.2,
+            "funFact": "The Louvre was a royal palace for centuries before it opened as a museum in 1793."
+          }
+        ],
         "packageName": "starter_pack",
         "pointsReward": 5000,
         "rewardBadge": "quest_icon",
         "hints": [
-          "This region has a strong tradition of celebrating engineering achievements through public monuments",
-          "The culture values innovation in materials and design, especially during periods of industrial advancement",
-          "Urban planning here often incorporates grand structures that become symbols of national identity"
+          "The journey begins in the capital of France, at the cathedral on the island in the Seine.",
+          "The second stop is the great museum on the Right Bank, about one kilometre west of Notre-Dame.",
+          "The tower stands at the north-western end of the Champ de Mars, on the Left Bank about 3 km west of the Louvre."
         ],
         "difficulty": "medium",
         "funFact": "The Eiffel Tower was meant to stand for only twenty years after the 1889 World's Fair, but its value as a radio mast saved it."
